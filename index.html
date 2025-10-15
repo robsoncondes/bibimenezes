@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style/style.css">
+    <title>Fabiany Menezes - Criadora de Conteúdo</title>
+</head>
+<body>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="profile-img">
+                <img src="/src/img/Fabiany Menezes (8).jpg" alt="Fabiany Menezes">
+            </div>
+            <h1 class="hero-title"> Fabiany Menezes</h1>
+            <p class="hero-subtitle">Criadora de Conteúdo Exclusivo</p>
+        </div>
+    </section>
+
+    <section class="social-links">
+        <div class="container">
+            <h2 class="section-title">Conecte-se Comigo</h2>
+            <div class="links-grid">
+                <a href="https://privacy.com.br/checkout/eubibimenezes" target="_blank" class="social-card privacy">
+                    <div class="social-icon">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/privacy-yo0vgTlVIMO2crJfMcHzZmOhxbsOOq.png" alt="Privacy">
+                    </div>
+                    <div class="social-info">
+                        <h3>Privacy</h3>
+                        <p>Conteúdo Exclusivo</p>
+                    </div>
+                </a>
+
+                
+                <a href="https://t.me/+meWjUgr726UwZDU5" target="_blank" class="social-card telegram">
+                        <div class="social-icon">
+                            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/telegram-AvHixMo6hlw5Pq8WIdNsosXtq8TAWr.png" alt="Telegram">
+                        </div>
+                        <div class="social-info">
+                            <h3>Telegram</h3>
+                            <p>Chat Direto</p>
+                        </div>
+                </a>
+
+                <a href="https://www.tiktok.com/@eubibimenezes111" class="social-card tiktok" target="_blank">
+                    <div class="social-icon">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tiktok-Tz1SiXoa33CX2cuaFe5ZVMA9KFiCfT.jpg" alt="TikTok">
+                    </div>
+                    <div class="social-info">
+                        <h3>Tik Tok</h3>
+                        <p>Vídeos Curtos</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <img src="/src/img/Fabiany Menezes (1).jpg" alt="Foto 1 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <img src="/src/img/Fabiany Menezes (2).jpg" alt="Foto 2 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <img src="/src/img/Fabiany Menezes (3).jpg" alt="Foto 3 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <img src="/src/img/Fabiany Menezes (4).jpg" alt="Foto 4 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <img src="/src/img/Fabiany Menezes (5).jpg" alt="Foto 5 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <img src="/src/img/Fabiany Menezes (6).jpg" alt="Foto 6 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(6)">
+                    <img src="/src/img/Fabiany Menezes (7).jpg" alt="Foto 7 ">
+                </div>
+                <div class="gallery-item" onclick="openLightbox(7)">
+                    <img src="/src/img/Fabiany Menezes.jpg" alt="Foto 8 ">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Robson Condes. Todos os direitos reservados.</p>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" src="/placeholder.svg" alt="Imagem ampliada">
+        <button class="lightbox-prev" onclick="changeImage(-1)">&#10094;</button>
+        <button class="lightbox-next" onclick="changeImage(1)">&#10095;</button>
+    </div>
+
+    <script src="/src/javascript/script.js"></script>
+</body>
+</html>
